@@ -28,11 +28,11 @@
 | **Hybrid Cloud** | Combination of public + private; keep some servers on-premises and extend to the cloud |
 
 ### 📐 3 Types of Cloud Computing (Service Models)
-| Model | You Manage | Provider Manages | Example |
-|-------|-----------|-----------------|---------|
-| **IaaS** (Infrastructure as a Service) | OS, apps, data | Networking, storage, servers, virtualization | EC2, VPC |
-| **PaaS** (Platform as a Service) | Apps, data | Everything else | Elastic Beanstalk, Heroku |
-| **SaaS** (Software as a Service) | Nothing (just use it) | Everything | Gmail, Dropbox, Zoom |
+| Model | You Manage | Provider Manages | Examples (AWS Services) | Examples (Other Companies) |
+|-------|-----------|-----------------|------------------------|---------------------------|
+| **IaaS** (Infrastructure as a Service) | OS, apps, data | Networking, storage, servers, virtualization | EC2, VPC, EBS, EFS | Azure VMs, Google Compute Engine, DigitalOcean |
+| **PaaS** (Platform as a Service) | Apps, data | Everything else | Elastic Beanstalk, RDS, Lambda, Fargate | Heroku, Google App Engine, Azure App Service |
+| **SaaS** (Software as a Service) | Nothing (just use it) | Everything | Amazon WorkSpaces, Amazon Chime, QuickSight, Amazon Connect | Gmail, Dropbox, Zoom, Salesforce, Microsoft 365 |
 
 ### 🌎 AWS Global Infrastructure
 - **Regions** → Geographic areas (e.g., us-east-1). Each has **2+ Availability Zones**.
